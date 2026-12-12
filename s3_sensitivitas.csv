@@ -1,0 +1,13 @@
+Varian,Ambang,Model,F1,PR_AUC
+Persentil 50,33.0,DT,0.6438,0.6526
+Persentil 50,33.0,RF,0.6879,0.7016
+Persentil 50,33.0,NN,0.6693,0.6687
+Persentil 75 (S1),49.0,DT,0.428,0.3608
+Persentil 75 (S1),49.0,RF,0.4611,0.4119
+Persentil 75 (S1),49.0,NN,0.4693,0.3959
+Persentil 90,60.0,DT,0.2466,0.1704
+Persentil 90,60.0,RF,0.2916,0.218
+Persentil 90,60.0,NN,0.2826,0.2042
+"Persentil 75, tanpa popularitas 0",50.0,DT,0.454,0.3926
+"Persentil 75, tanpa popularitas 0",50.0,RF,0.4848,0.4616
+"Persentil 75, tanpa popularitas 0",50.0,NN,0.4953,0.4413

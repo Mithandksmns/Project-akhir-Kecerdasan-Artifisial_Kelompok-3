@@ -1,0 +1,4 @@
+Model,PR_AUC audio saja,PR_AUC + metadata,F1 audio saja,F1 + metadata,Tambahan PR_AUC
+DT,0.3608,0.3903,0.428,0.4581,0.0296
+RF,0.4119,0.6094,0.4611,0.5645,0.1975
+NN,0.3959,0.6461,0.4693,0.6082,0.2502

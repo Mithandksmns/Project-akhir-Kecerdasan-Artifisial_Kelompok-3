@@ -1,0 +1,4 @@
+,PR-AUC rata-rata,Simpangan baku,Selisih latih-validasi
+DT,0.3552,0.0073,0.1274
+RF,0.4099,0.0087,0.4443
+NN,0.3994,0.0106,0.0241

@@ -1,0 +1,4 @@
+Model A,Model B,Selisih rata-rata (A-B),t,p-value,"Signifikan (p<0,05)"
+RF,DT,0.0547,14.5745,0.0,True
+NN,DT,0.0443,10.5578,0.0,True
+RF,NN,0.0104,4.5726,0.0004,True
